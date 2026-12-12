@@ -1,4 +1,4 @@
-# Strawberry: autonomous mapping and navigation robot (ROS 2 Jazzy)
+# Strawberry: autonomous mapping and navigation robot (ROS 2 Jazzy) with dynamic obstacle avoidance
 
 Strawberry is a small differential-drive robot that maps an unknown space by itself, saves the map, then navigates on it while avoiding moving obstacles. It runs on a Raspberry Pi 5 (Ubuntu 24.04, ROS 2 Jazzy) with an Arduino GIGA R1 for real-time motor, encoder and IMU handling, and a YDLidar for scanning.
 
